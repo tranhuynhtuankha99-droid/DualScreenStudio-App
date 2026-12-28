@@ -1,5 +1,5 @@
 # DualScreen Studio — Cài đặt và sử dụng
-
+Phát triển bởi **Wise-is**
 Ứng dụng hiển thị theme và thông số máy tính lên các màn LCD USB (TURZX 8.8″, LOVINGCOOL SC70, Jungle Leopard…) trên Windows 10/11 64-bit.
 
 ## Tải về
