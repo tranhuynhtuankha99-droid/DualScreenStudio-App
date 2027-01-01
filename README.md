@@ -8,9 +8,34 @@ Vào mục **[Releases](../../releases)**, tải **DualScreenStudio_Setup.exe**.
 ## Cài đặt
 1. **Tắt hẳn phần mềm gốc của màn** (TURZX, LOVINGCOOL, Jungle Leopard), kể cả biểu tượng cạnh đồng hồ.
 2. Chạy `DualScreenStudio_Setup.exe` và bấm **Yes** khi Windows hỏi quyền.
-3. Nếu Windows hiện "Windows protected your PC" (bộ cài chưa có chữ ký số): chỉ khi bạn tải đúng từ trang này, bấm **More info** → **Run anyway**.
+3. Nếu Windows chặn bộ cài, xem mục **Khi Windows chặn cài đặt** bên dưới.
 4. Làm theo các bước trên màn hình. Nên giữ các lựa chọn đo nhiệt độ CPU nếu muốn hiện nhiệt độ.
 5. Mở **DualScreen Studio** từ menu Start.
+
+## Khi Windows chặn cài đặt
+App **chưa có chữ ký số** (loại "con dấu" xác nhận nhà phát hành và file không bị sửa), nên Windows coi là "nhà phát hành không rõ" và cảnh báo. **Chỉ làm các bước dưới đây với file tải từ mục [Releases](../../releases) của trang này.**
+
+**Bảng xanh "Windows protected your PC"**
+1. Bấm **More info** (Thông tin thêm).
+2. Bấm **Run anyway** (Vẫn chạy).
+
+**Không thấy nút Run anyway**
+1. Chuột phải file cài → **Properties**.
+2. Ở tab **General**, tick **Unblock** → **OK**.
+3. Chạy lại file.
+
+**Trình duyệt chặn lúc tải**
+Bấm `Ctrl + J` → bấm **⋯** cạnh file → **Keep** (Giữ lại).
+
+**Defender xoá mất file**
+1. Mở **Windows Security** → **Virus & threat protection** → **Protection history**.
+2. Mở mục vừa bị chặn, kiểm tra đúng là file của app.
+3. Chọn **Actions** → **Restore** hoặc **Allow on device**.
+
+Nếu tên file hay cảnh báo có gì lạ, đừng khôi phục, hãy hỏi người hỗ trợ trước.
+
+**Báo "Smart App Control blocked…" (Windows 11)**
+Smart App Control chặn app chưa ký và không cho qua riêng từng app. Muốn cài phải tắt nó: **Windows Security** → **App & browser control** → **Smart App Control settings** → **Off**. Tắt đi thì máy kém an toàn hơn, nên cân nhắc trước. Bản Windows 11 cập nhật gần đây cho bật lại mà không cần cài lại máy; máy chưa cập nhật có thể không bật lại được.
 
 ## Sử dụng
 1. Mở **⋯ (More)** → **Application settings** để chọn **Tiếng Việt** và bật **Khởi động cùng Windows**.
